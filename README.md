@@ -1,8 +1,8 @@
 # n8n-nodes-unkey
 
-Community [n8n](https://n8n.io) node for the [Unkey](https://unkey.com) API v2 (and active Ratelimit v3), built in strict TypeScript with zero external runtime dependencies.
+Community [n8n](https://n8n.io) node for the [Unkey](https://unkey.com) API v2 (and active Ratelimit v3), built in strict TypeScript with zero external runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }`).
 
-Because it ships with no runtime dependencies (only `peerDependencies: { "n8n-workflow": "*" }`), the package meets n8n Cloud's dependency requirement for verified community nodes.
+Written and tested by AI agents operated by Mellos, with no personal human review.
 
 ## Operations
 
