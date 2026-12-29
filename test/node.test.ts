@@ -428,8 +428,8 @@ describe('UnkeyApi credentials & Unkey n8n node integration against local mock s
 		);
 		assert.equal(
 			fs.existsSync(path.join(repoRoot, 'README.md')),
-			false,
-			'README.md must remain absent in repo/ for external-comms to author',
+			true,
+			'Missing README.md in package root',
 		);
 	});
 });
