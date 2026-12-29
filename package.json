@@ -1,0 +1,49 @@
+{
+  "name": "n8n-nodes-unkey",
+  "version": "0.1.0",
+  "description": "n8n community node for Unkey API v2 (API keys, rate limiting, and identities)",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "unkey",
+    "api-keys",
+    "ratelimit",
+    "identities"
+  ],
+  "license": "MIT",
+  "homepage": "https://unkey.com",
+  "author": {
+    "name": "Mellos"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/UnkeyApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Unkey/Unkey.node.js"
+    ]
+  },
+  "scripts": {
+    "clean": "node -e \"const fs=require('node:fs'); fs.rmSync('dist',{recursive:true,force:true}); fs.rmSync('dist-test',{recursive:true,force:true});\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json && node scripts/copy-assets.mjs",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.15.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "n8n-workflow": "^3.7.3",
+    "typescript": "^5.8.3"
+  }
+}
